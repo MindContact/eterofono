@@ -16,6 +16,14 @@
     "test": "node --test test/",
     "demo": "node tools/serve.mjs 8148"
   },
+  "keywords": ["theremin", "synth", "tracker", "audioworklet", "webaudio"],
   "author": "MindContact | Roberto Luttino",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MindContact/eterofono.git"
+  },
+  "homepage": "https://github.com/MindContact/eterofono#readme",
+  "bugs": "https://github.com/MindContact/eterofono/issues",
   "engines": { "node": ">=18" }
 }
